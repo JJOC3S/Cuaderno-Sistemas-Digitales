@@ -77,15 +77,15 @@ El **teorema de Nyquist-Shannon** establece que una señal limitada en frecuenci
 
 ### Fórmula fundamental
 
-\[
-f_s \geq 2f_{max}
-\]
+```text
+fs >= 2 * fmax
+```
 
 Donde:
 
-- \(f_s\): Frecuencia de muestreo.
-- \(f_{max}\): Frecuencia máxima de la señal.
-- \(2f_{max}\): Frecuencia de Nyquist o tasa mínima de muestreo.
+- fs: Frecuencia de muestreo.
+- fmax: Frecuencia máxima de la señal.
+- 2 * fmax: Frecuencia mínima de muestreo.
 
 ### Conceptos importantes
 
@@ -155,4 +155,49 @@ Funciones principales:
 - `Wire.endTransmission()`: Finaliza la transmisión.
 - `Wire.requestFrom()`: Solicita información a un dispositivo.
 - `Wire.available()`: Comprueba si existen datos disponibles.
-- `Wire.read()`: Lee los datos
+- `Wire.read()`: Lee los datos recibidos.
+
+## 6. Resumen de conceptos fundamentales
+
+| Concepto | Definición |
+|---|---|
+| PDS | Procesamiento digital de señales. |
+| FFT | Algoritmo para calcular la transformada discreta de Fourier. |
+| Frecuencia | Número de ciclos por segundo (Hz). |
+| Muestreo | Obtención de valores discretos de una señal. |
+| Cuantificación | Asignación de niveles discretos de amplitud. |
+| Codificación | Representación binaria de los valores digitales. |
+| ADC | Convertidor analógico-digital. |
+| Nyquist | Establece la frecuencia mínima de muestreo. |
+| Aliasing | Distorsión frecuencial por muestreo insuficiente. |
+| I2C | Protocolo de comunicación serial síncrona. |
+| SDA | Línea de transmisión de datos. |
+| SCL | Línea de sincronización mediante reloj. |
+| ESP32 | Microcontrolador con soporte para comunicación I2C. |
+
+### Fórmulas importantes
+
+**1. Frecuencia mínima de muestreo (Nyquist)**
+
+```text
+fs >= 2 * fmax
+```
+
+**2. Período de muestreo**
+
+```text
+Ts = 1 / fs
+```
+
+**3. Resolución frecuencial de la FFT**
+
+```text
+Delta_f = fs / N
+```
+
+Donde:
+
+- Ts: Período de muestreo.
+- fs: Frecuencia de muestreo.
+- Delta_f: Resolución en frecuencia.
+- N: Número de muestras utilizadas en la FFT.
